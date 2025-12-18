@@ -1,0 +1,11 @@
+---
+description: Controlador RESTful con documentación Swagger.
+globs: src/schematics/*/*.controller.ts
+alwaysApply: false
+---
+[cite_start]Ubicación: `src/schematics/{modulo}/{modulo}.controller.ts`[cite: 15].
+
+Requisitos:
+- [cite_start]Decorador `@ApiTags('{Modulo}')` y `@Controller('{modulo}')`[cite: 15, 19].
+- [cite_start]Rutas: `GET /search`, `POST /`, `PATCH /:id`, `GET /:id`, `DELETE /:id`[cite: 15].
+- [cite_start]Usa el servicio del módulo para todas las operaciones[cite: 15, 19].

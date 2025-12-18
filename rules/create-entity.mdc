@@ -1,0 +1,15 @@
+---
+description: Generación de entidades siguiendo el estándar de nombrado de tablas.
+globs: src/schematics/*/entities/*.ts
+alwaysApply: false
+---
+[cite_start]Sigue estos pasos para la entidad[cite: 32]:
+1. [cite_start]Solicita: `{circ}` (circuito), `{nn}` (secuencial), `{tpo}` (tbl, cab, det, mov, arb)[cite: 32, 33].
+2. [cite_start]Tabla: `{circ}_{nn}_{tpo}_{modulo}`[cite: 33].
+3. [cite_start]Ubicación: `src/schematics/{modulo}/entities/{modulo}.entity.ts`[cite: 33].
+
+Reglas de contenido:
+- [cite_start]Decorador `@Entity('{nombreTabla}')` y extiende de `BaseEntity`[cite: 34, 35].
+- [cite_start]Columnas: `@Column({ name: '{circ}{nn}_{nombreCampo}' })` en snake_case[cite: 35, 36].
+- [cite_start]Relaciones: `@ManyToOne` con `@JoinColumn({ name: 'rela_{circ}{nn}' })`[cite: 38].
+- [cite_start]Método estático `fromId(id: number)` incluido[cite: 37, 38].

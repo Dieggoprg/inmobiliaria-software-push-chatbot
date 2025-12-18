@@ -1,0 +1,12 @@
+---
+description: Generación de DTOs (Create, Update, Search, Main).
+globs: src/schematics/*/dto/*.ts
+alwaysApply: false
+---
+[cite_start]Ubicación: `src/schematics/{modulo}/dto/`[cite: 99].
+
+Archivos requeridos:
+- [cite_start]`{modulo}.dto.ts`: Extiende `CommonDTO`, usa `@Expose()` y `@ApiProperty()`[cite: 99, 100].
+- [cite_start]`create-{modulo}-request.dto.ts`: Usa `class-validator` (`@IsString`, etc.)[cite: 104, 106].
+- [cite_start]`update-{modulo}-request.dto.ts`: Igual que create, pero todos los campos `@IsOptional()`[cite: 108, 110].
+- [cite_start]`search-{modulo}-request.dto.ts`: Extiende `BaseSearchDto` con campos opcionales[cite: 112, 114].

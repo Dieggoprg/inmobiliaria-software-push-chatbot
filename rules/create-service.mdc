@@ -1,0 +1,11 @@
+---
+description: Servicio de negocio con métodos CRUD estándar.
+globs: src/schematics/*/*.service.ts
+alwaysApply: false
+---
+[cite_start]Ubicación: `src/schematics/{modulo}/{modulo}.service.ts`[cite: 3].
+
+Contenido:
+- [cite_start]Inyecta `{Modulo}Mapper` y `{Modulo}Repository`[cite: 3, 6].
+- [cite_start]Métodos: `create`, `update`, `findById`, `remove` y `search`[cite: 3].
+- [cite_start]Maneja excepciones como `NotFoundException` si el registro no existe[cite: 3, 8].

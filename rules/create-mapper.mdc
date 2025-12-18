@@ -1,0 +1,11 @@
+---
+description: Mapeos bidireccionales entre Entidades y DTOs.
+globs: src/schematics/*/mappers/*.ts
+alwaysApply: false
+---
+[cite_start]Ubicación: `src/schematics/{modulo}/mappers/{modulo}.mapper.ts`[cite: 74].
+
+Contenido obligatorio:
+- [cite_start]Clase `@Injectable()` llamada `{Modulo}Mapper`[cite: 74, 75].
+- [cite_start]Métodos: `entity2DTO`, `page2Dto`, `createDTO2Entity` y `updateDTO2Entity`[cite: 75, 76, 77, 78].
+- [cite_start]Usa `plainToInstance` para conversiones seguras[cite: 75, 87].

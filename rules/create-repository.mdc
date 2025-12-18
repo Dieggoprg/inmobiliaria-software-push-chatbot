@@ -1,0 +1,10 @@
+---
+description: Repositorio personalizado con soporte para búsqueda paginada.
+alwaysApply: false
+---
+[cite_start]Ubicación: `src/schematics/{modulo}/repository/{modulo}.repository.ts`[cite: 54].
+
+Estructura:
+- [cite_start]Extiende `Repository<Entidad>` y usa `@Injectable()`[cite: 54, 57].
+- [cite_start]Usa `@InjectDataSource()` en el constructor[cite: 54, 57].
+- [cite_start]Método `search()`: Implementa `SelectQueryBuilder` con `leftJoinAndSelect`, `skip()` y `take()` para paginación[cite: 54, 58, 68].

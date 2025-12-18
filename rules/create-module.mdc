@@ -1,0 +1,18 @@
+---
+description: Regla para la creación de la estructura base de un nuevo módulo.
+globs: src/schematics/**
+alwaysApply: false
+---
+[cite_start]Eres un experto en arquitectura modular de NestJS[cite: 90]. 
+
+Al solicitar un nuevo módulo:
+1. [cite_start]Genera una carpeta en `src/schematics/{modulo}`[cite: 91].
+2. [cite_start]Crea la siguiente estructura de archivos vacíos[cite: 92]:
+   - [cite_start]`dto/create-{modulo}-request.dto.ts`, `update-{modulo}-request.dto.ts`, `search-{modulo}-request.dto.ts`, `{modulo}.dto.ts`[cite: 92, 93].
+   - [cite_start]`entities/{modulo}.entity.ts`[cite: 93].
+   - [cite_start]`mappers/{modulo}.mapper.ts`[cite: 93, 94].
+   - [cite_start]`repository/{modulo}.repository.ts`[cite: 94].
+   - [cite_start]`{modulo}.controller.ts`, `{modulo}.service.ts`, `{modulo}.module.ts`[cite: 94, 95].
+
+3. [cite_start]Para la entidad, sigue [create-entity.mdc][cite: 95].
+4. [cite_start]Registra el `{modulo}.module.ts` en `src/app.module.ts`[cite: 95].
